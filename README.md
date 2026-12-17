@@ -125,6 +125,20 @@ Pickle Rick, Simple CTF, Vulnversity, RootMe, Bounty Hacker, Mr Robot CTF, Expos
 
 ---
 
+## Hands-on lab platforms
+
+- **LabEx** — https://labex.io — interactive, browser-based Linux/DevOps/Cybersecurity labs (no VM setup needed). Free tier includes beginner skill trees and practice labs; useful for drilling Linux commands and tooling alongside the TryHackMe rooms above (especially Linux Fundamentals 1, Introductory Networking, Nmap/Wireshark rooms).
+
+  **Skill trees:** Linux, DevOps, Cybersecurity, AWS.
+
+  **Beginner courses/labs:** Quick Start with Linux, Cybersecurity Labs for Beginners, Docker for Beginners, AWS Foundations for Beginners, Linux Commands Practice Online, Kali Linux for Beginners, Kubernetes for Beginners, Nmap for Beginners, Shell for Beginners, Git for Beginners, Wireshark for Beginners, Ansible for Beginners, CTF for Beginners, Terraform for Beginners, 100 Days of Linux, Jenkins for Beginners.
+
+  **Certification prep:** RHCSA, RHCE, CompTIA Linux+/A+/Network+/Security+, CKA, CKAD, CKS, LFCS.
+
+  **Playgrounds (free, browser):** Online Linux Terminal, Online Kali Linux, Online Docker/Kubernetes/Ansible/Jenkins Playgrounds, Online Nmap/Wireshark/MySQL/PostgreSQL, Online Shell/Bash/Git Playgrounds.
+
+---
+
 ## Where the free tier runs out — and whether to pay
 
 Free gives you roughly **9–10 hours of SOC-relevant content**, which is enough to know the job and be interview-credible at L1 level. It runs out at exactly the part that makes you hireable at Tier 2: hands-on Splunk, ELK and Sysmon. Those are the tool rooms employers actually screen on.
