@@ -137,6 +137,29 @@ Pickle Rick, Simple CTF, Vulnversity, RootMe, Bounty Hacker, Mr Robot CTF, Expos
 
   **Playgrounds (free, browser):** Online Linux Terminal, Online Kali Linux, Online Docker/Kubernetes/Ansible/Jenkins Playgrounds, Online Nmap/Wireshark/MySQL/PostgreSQL, Online Shell/Bash/Git Playgrounds.
 
+### LabEx roadmap — paired with the 12-week SOC schedule
+
+Work through each row in order alongside that week's TryHackMe rooms. Every LabEx item runs in the browser, so phone or PC both work.
+
+| Weeks | LabEx labs (do in this order) | Pairs with |
+|-------|-------------------------------|------------|
+| 1 | Cybersecurity Labs for Beginners → Online Linux Terminal | Junior Sec Analyst Intro, Defensive Security Intro, SOC Fundamentals — get the security vocabulary and try a terminal |
+| 2 | Quick Start with Linux → Linux Commands Practice Online → Shell for Beginners → Online Linux/Search playground | Introductory Networking, Linux Fundamentals 1 — make `ls/cd/grep/find` muscle memory |
+| 3 | Nmap for Beginners → Wireshark for Beginners → Online Nmap / Online Wireshark Playgrounds | Introductory Networking, Windows Fundamentals 1 — see ports, packets and hosts you'll later read in logs |
+| 4 | Linux Commands Practice Online (grep/awk/sort/uniq) → Online Linux Terminal | Introduction to SIEM (part 1) — practise reading raw text logs by hand before querying them |
+| 5 | Git for Beginners → Online Git Playground | Introduction to SIEM (part 2) — version your log-source cheat sheet and SPL queries |
+| 6 | Cybersecurity Labs for Beginners (incident/response scenarios) → CTF for Beginners | IR Playbooks — recognise suspicious activity and map it to response steps |
+| 7 | Shell for Beginners → Online Shell/Bash Playground (parse email headers with grep) | Phishing Analysis Fundamentals, Phishing Emails in Action — read headers/source as text |
+| 8 | Online Shell/Bash Playground (deobfuscate HTML/CSS/JS with grep/sed) → Kali Linux for Beginners | ParrotPost, Intro to Cyber Threat Intel — inspect lure pages and attacker tradecraft |
+| 9 | Online Kali Linux → Online Wireshark Playground | SOC L2 Alert Triage — attacker-side tools and packet evidence for building a case timeline |
+| 10 | Cybersecurity Labs for Beginners (detection/AV scenarios) → Online Kali Linux | Introduction to EDR, Introduction to Antivirus — compare attacker actions with what endpoint tooling would log |
+| 11 | Wireshark for Beginners (PCAP review) → Online Wireshark Playground → AWS Foundations for Beginners | Intro to Digital Forensics, History of Malware, Cloud Security Pitfalls — evidence handling and cloud visibility gaps |
+| 12 | Cybersecurity Labs for Beginners → CTF for Beginners → Online Linux Terminal | Windows Forensics 1, Threat Hunting: Introduction — capstone drill: investigate, timeline, write up |
+
+**Gaps to know:** LabEx has no SIEM (Splunk/ELK), Windows, EDR/AV or phishing-mailbox lab of its own. Those rows use the closest browser lab so you keep the habit of touching the terminal/evidence; the TryHackMe room is the primary source for that week's tool.
+
+**After the 12 weeks (optional, ordered):** Docker for Beginners → Kubernetes for Beginners → Ansible for Beginners → Terraform for Beginners → Jenkins for Beginners → certification prep (CompTIA Network+/Security+, LFCS, CKA). Use these when you move into cloud/SOC-engineering roles.
+
 ---
 
 ## Where the free tier runs out — and whether to pay
