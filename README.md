@@ -144,7 +144,7 @@ Work through each row in order alongside that week's TryHackMe rooms. Every LabE
 | Weeks | LabEx labs (do in this order) | Pairs with |
 |-------|-------------------------------|------------|
 | 1 | Cybersecurity Labs for Beginners → Online Linux Terminal | Junior Sec Analyst Intro, Defensive Security Intro, SOC Fundamentals — get the security vocabulary and try a terminal |
-| 2 | Quick Start with Linux → Linux Commands Practice Online → Shell for Beginners → Online Linux/Search playground | Introductory Networking, Linux Fundamentals 1 — make `ls/cd/grep/find` muscle memory |
+| 2 | Quick Start with Linux → Linux Commands Practice Online → Shell for Beginners → Online Shell/Bash Playground | Introductory Networking, Linux Fundamentals 1 — make `ls/cd/grep/find` muscle memory |
 | 3 | Nmap for Beginners → Wireshark for Beginners → Online Nmap / Online Wireshark Playgrounds | Introductory Networking, Windows Fundamentals 1 — see ports, packets and hosts you'll later read in logs |
 | 4 | Linux Commands Practice Online (grep/awk/sort/uniq) → Online Linux Terminal | Introduction to SIEM (part 1) — practise reading raw text logs by hand before querying them |
 | 5 | Git for Beginners → Online Git Playground | Introduction to SIEM (part 2) — version your log-source cheat sheet and SPL queries |
